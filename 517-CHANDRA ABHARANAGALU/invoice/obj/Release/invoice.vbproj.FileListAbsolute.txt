@@ -1,0 +1,304 @@
+D:\update\invoice\sp\invoice\obj\Release\invoice.exe
+D:\update\invoice\sp\invoice\bin\Release\invoice.exe.manifest
+D:\update\invoice\sp\invoice\bin\Release\invoice.application
+D:\update\invoice\sp\invoice\bin\Release\invoice.exe
+D:\update\invoice\sp\invoice\bin\Release\invoice.pdb
+D:\update\invoice\sp\invoice\bin\Release\invoice.xml
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\update\invoice\sp\invoice\bin\Release\FlashControlV71.dll
+D:\update\invoice\sp\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\update\invoice\sp\invoice\bin\Release\stdole.dll
+D:\update\invoice\sp\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\update\invoice\sp\invoice\obj\Release\invoice.Form1.resources
+D:\update\invoice\sp\invoice\obj\Release\invoice.Resources.resources
+D:\update\invoice\sp\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\update\invoice\sp\invoice\obj\Release\invoice.exe.manifest
+D:\update\invoice\sp\invoice\obj\Release\invoice.application
+D:\update\invoice\sp\invoice\obj\Release\invoice.xml
+D:\update\invoice\sp\invoice\obj\Release\invoice.pdb
+D:\update\invoice\sp\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\update\invoice\Chandra\invoice\bin\Release\invoice.exe.manifest
+D:\update\invoice\Chandra\invoice\bin\Release\invoice.application
+D:\update\invoice\Chandra\invoice\bin\Release\invoice.exe
+D:\update\invoice\Chandra\invoice\bin\Release\invoice.pdb
+D:\update\invoice\Chandra\invoice\bin\Release\invoice.xml
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\update\invoice\Chandra\invoice\bin\Release\FlashControlV71.dll
+D:\update\invoice\Chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\update\invoice\Chandra\invoice\bin\Release\stdole.dll
+D:\update\invoice\Chandra\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.Form1.resources
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.Resources.resources
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.exe.manifest
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.application
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.exe
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.xml
+D:\update\invoice\Chandra\invoice\obj\Release\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\FlashControlV71.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\stdole.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.Form1.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.Resources.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\chandra\invoice\obj\Release\invoice.application
+D:\Invoice GST\Ganesh\invoice\chandra\invoice\obj\Release\invoice.exe
+D:\Invoice GST\Ganesh\invoice\chandra\invoice\obj\Release\invoice.xml
+D:\Invoice GST\Ganesh\invoice\chandra\invoice\obj\Release\invoice.pdb
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\chandra\invoice\obj\Release\invoice.exe
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\chandra\invoice\obj\Release\invoice.xml
+\\Dell\jm 916 final invoices\backups from manu\OFFICE\new invoices i changed\chandra\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.exe
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.xml
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\invoice.application
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\invoice.exe
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\invoice.pdb
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\invoice.xml
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\FlashControlV71.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\stdole.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.Form1.resources
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.Resources.resources
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\chandrabharana\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\chandrabharana\invoice\obj\Release\invoice.application
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.exe
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.xml
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.pdb
+F:\INVOICES\chandrabharana\invoice\bin\Release\invoice.exe.manifest
+F:\INVOICES\chandrabharana\invoice\bin\Release\invoice.application
+F:\INVOICES\chandrabharana\invoice\bin\Release\invoice.exe
+F:\INVOICES\chandrabharana\invoice\bin\Release\invoice.pdb
+F:\INVOICES\chandrabharana\invoice\bin\Release\invoice.xml
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\FlashControlV71.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\stdole.dll
+F:\INVOICES\chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.Form1.resources
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.Resources.resources
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.exe.manifest
+F:\INVOICES\chandrabharana\invoice\obj\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\FlashControlV71.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\stdole.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.Form1.resources
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.Resources.resources
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\517-chandrabharana\invoice\obj\Release\invoice.application
+E:\INVOICE UPDATE___2024\517-chandrabharana\invoice\obj\Release\invoice.exe
+E:\INVOICE UPDATE___2024\517-chandrabharana\invoice\obj\Release\invoice.xml
+E:\INVOICE UPDATE___2024\517-chandrabharana\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\invoice.application
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\invoice.exe
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\invoice.pdb
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\invoice.xml
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\FlashControlV71.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\stdole.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.Form1.resources
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.Resources.resources
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.exe.manifest
+D:\Daily_invoice_changes\2025_invoice changes\517-chandrabharana\invoice\obj\Release\invoice.application
